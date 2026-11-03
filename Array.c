@@ -41,4 +41,5 @@ int main(){
             printf("Element [%d][%d]: %d\n", (i+1), (j+1),b[i][j]);
         }
     }
+    return 0;
 }
