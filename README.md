@@ -16,9 +16,14 @@ So far, I have covered:
 * Array Traversal Using Pointers
 * Binary Search — Iterative
 * Binary Search — Recursive
+* Binary Search Tree (BST) — Node Insertion, Searching, Min & Max Elements
+* Binary Search Tree Traversals — Inorder, Preorder, Postorder
 * Bubble Sort
+* Circular Linked List — Implementation, Insertion, Deletion
 * Data Structure Identification
 * Deleting Elements from an Array
+* Doubly Linked List — Implementation, Insertion, Deletion
+* Hybrid Sorting and Merging — Multi-Array Sorting
 * Insertion Sort
 * Inserting Elements in an Array
 * Linear Search
@@ -29,10 +34,12 @@ So far, I have covered:
 * Modified Selection Sort
 * Pattern Printing and Nested Loops
 * Pointers and Pointer Arithmetic
-* Quick Sort
 * Queue
+* Quick Sort
 * Recursion vs. Iteration — Factorial
 * Selection Sort
+* Singly Linked List — Implementation, Insertion, Deletion, Reversing (Iterative and Recursive)
+* Spotify Clone
 * Stack
 
 ## 🚀 What's Next?
@@ -41,8 +48,6 @@ Many more topics will be added to this repository as the semester progresses.
 
 Future topics will mainly include:
 
-* Linked List
-* Trees
 * Graphs
 
 This repository will be updated regularly as I learn and complete more topics.
