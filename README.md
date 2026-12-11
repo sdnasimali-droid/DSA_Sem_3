@@ -16,8 +16,7 @@ So far, I have covered:
 * Array Traversal Using Pointers
 * Binary Search — Iterative
 * Binary Search — Recursive
-* Binary Search Tree (BST) — Node Insertion, Searching, Min & Max Elements
-* Binary Search Tree Traversals — Inorder, Preorder, Postorder
+* Binary Tree Traversals — Inorder, Preorder, Postorder
 * Bubble Sort
 * Circular Linked List — Implementation, Insertion, Deletion
 * Data Structure Identification
